@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/primary">
+
+    <!-- Premium Background Glow (Removed for cleaner look as requested) -->
+    <View
+        android:id="@+id/bg_glow"
+        android:layout_width="300dp"
+        android:layout_height="300dp"
+        android:layout_centerInParent="true"
+        android:alpha="0" />
+
+    <FrameLayout
+        android:id="@+id/animation_container"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <!-- The Central Logo (Hidden initially) -->
+        <LinearLayout
+            android:id="@+id/logo_container"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:gravity="center"
+            android:orientation="vertical"
+            android:alpha="0"
+            android:scaleX="0.5"
+            android:scaleY="0.5">
+
+            <ImageView
+                android:id="@+id/img"
+                android:src="@drawable/ic_money"
+                android:layout_width="120dp"
+                android:layout_height="120dp"
+                android:elevation="20dp" />
+
+            <TextView
+                android:id="@+id/splash_text"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="offPay"
+                android:textColor="@color/white"
+                android:textSize="48sp"
+                android:textStyle="bold"
+                android:letterSpacing="0.05"
+                android:layout_marginTop="16dp" />
+
+            <TextView
+                android:id="@+id/splash_tagline"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Fast • Secure • Trusted"
+                android:textColor="@color/accent"
+                android:textSize="14sp"
+                android:letterSpacing="0.2"
+                android:textAllCaps="true"
+                android:layout_marginTop="4dp" />
+        </LinearLayout>
+
+        <!-- Money Particle for entrance -->
+        <ImageView
+            android:id="@+id/money_particle"
+            android:layout_width="60dp"
+            android:layout_height="60dp"
+            android:src="@drawable/gold_coin"
+            android:visibility="gone"
+            android:elevation="30dp" />
+
+    </FrameLayout>
+
+    <ProgressBar
+        android:id="@+id/loader"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:layout_alignParentBottom="true"
+        android:layout_centerHorizontal="true"
+        android:layout_marginBottom="48dp"
+        android:indeterminateTint="@color/accent"
+        android:alpha="0"
+        style="?android:attr/progressBarStyleSmall" />
+
+</RelativeLayout>

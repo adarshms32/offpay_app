@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Premium Dark Mode Palette -->
+    <color name="primary">#0B0E14</color>
+    <color name="primary_light">#1C212B</color>
+    <color name="secondary">#00E676</color>
+    <color name="accent">#00B0FF</color>
+    <color name="background">#0B0E14</color>
+    <color name="surface">#161B22</color>
+    <color name="text_primary">#F0F6FC</color>
+    <color name="text_secondary">#8B949E</color>
+    <color name="white">#FFFFFF</color>
+    <color name="error">#FF5252</color>
+
+    <!-- Gold/Coin Colors -->
+    <color name="gold">#FFD700</color>
+    <color name="gold_dark">#B8860B</color>
+
+    <color name="grad_start">#00E676</color>
+    <color name="grad_end">#00B0FF</color>
+</resources>
